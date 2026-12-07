@@ -1,0 +1,25 @@
+<div class="app-container">
+  <header>
+    <div class="avatar">🤖</div>
+    <div class="info">
+      <h1>Nexus IA</h1>
+      <span class="status">● Online • Sabe de quase tudo</span>
+    </div>
+    <button class="btn-limpar" onclick="limparChat()" title="Limpar conversa">🗑️</button>
+  </header>
+
+  <div id="chat">
+    <div class="msg ia">E aí! Visual novo na área ✨<br>Pode perguntar qualquer coisa, pedir ajuda ou mandar eu contar uma piada!</div>
+  </div>
+
+  <div class="sugestoes">
+    <button onclick="usarSugestao('Me conta uma piada boa')">😂 Conta uma piada</button>
+    <button onclick="usarSugestao('Me dá uma ideia de jogo simples')">🎮 Ideia de jogo</button>
+    <button onclick="usarSugestao('Me explica algo curioso do espaço')">🚀 Curiosidade</button>
+  </div>
+
+  <div id="controles">
+    <input type="text" id="texto" placeholder="Pergunte qualquer coisa..." autocomplete="off">
+    <button id="btn-enviar" onclick="enviar()">➤</button>
+  </div>
+</div>
